@@ -49,4 +49,4 @@ const neha = {
 
 ---
 
-<sub>*"Neha's proactivity is one of your greatest strengths and it shows in the results."* — Digital Business Director, Laerdal Medical</sub>
+<sub>*"Neha's proactivity is one of her greatest strengths and it shows in the results."* — Digital Business Director, Laerdal Medical</sub>
